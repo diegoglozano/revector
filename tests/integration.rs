@@ -23,7 +23,7 @@ use testcontainers::GenericImage;
 /// README — they are bumped together. Override with `REVECTOR_QDRANT_VERSION`
 /// to probe a different server without touching code; the scheduled
 /// `qdrant-compat` CI job points this at `latest` to catch new releases early.
-const SUPPORTED_QDRANT_VERSION: &str = "v1.20.0";
+const SUPPORTED_QDRANT_VERSION: &str = "v1.20.2";
 
 /// Boot a Qdrant container and return it alongside a ready config.
 ///
