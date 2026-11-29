@@ -23,3 +23,6 @@ tap = "diegoglozano/homebrew-tap"
 publish-jobs = ["homebrew"]
 # Generate SLSA build-provenance attestations for released artifacts.
 github-attestations = true
+
+[dist.github-custom-runners]
+aarch64-apple-darwin = "macos-15"
