@@ -32,6 +32,7 @@ specific Qdrant server line, kept in lockstep with the `qdrant-client` crate:
 
 | revector | `qdrant-client` crate | Qdrant server (tested) |
 |----------|-----------------------|------------------------|
+| 0.7.x    | 1.21                  | 1.21.x (CI runs `v1.21.0`) |
 | 0.6.x    | 1.20                  | 1.20.x (CI runs `v1.20.2`) |
 | 0.5.x    | 1.19                  | 1.19.x (CI runs `v1.19.0`) |
 | 0.4.x    | 1.18                  | 1.18.x (CI runs `v1.18.2`) |
@@ -81,8 +82,8 @@ Qdrant 1.20 migrations can enable BM25 ranking directly on payload text:
 Revector creates the index; applications query it with Qdrant's text Query API.
 For an existing text index, delete and recreate it in a new revision to change
 its settings. See the [index reference](https://diegoglozano.github.io/revector/reference/operations/create_payload_index.html).
-When upgrading a server, follow Qdrant's [1.20 upgrade notes](https://qdrant.tech/blog/qdrant-1.20.x/#upgrading-to-version-120),
-including internal authentication and inline-storage memory changes.
+Before upgrading a server, review Qdrant's [upgrade notes](https://qdrant.tech/documentation/upgrades/),
+including the HNSW indexing defaults and Greek stemming changes in 1.21.
 
 ## Install
 
