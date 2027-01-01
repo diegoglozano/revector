@@ -6,6 +6,11 @@ All notable changes to revector are documented here. The format is based on
 
 ## [Unreleased]
 
+## [0.7.0] - 2027-01-01
+
+### Changed
+- Upgrade to `qdrant-client` 1.21 and pin the integration suite to Qdrant `v1.21.0`.
+
 ## [0.6.1] - 2026-11-29
 
 ### Changed
@@ -136,7 +141,8 @@ All notable changes to revector are documented here. The format is based on
 - Commands: `init`, `new`, `status`, `up`, `down`, `to`, `diff`.
 - Distribution via cargo-dist (binaries + installers), crates.io, and Homebrew.
 
-[Unreleased]: https://github.com/diegoglozano/revector/compare/v0.6.1...HEAD
+[Unreleased]: https://github.com/diegoglozano/revector/compare/v0.7.0...HEAD
+[0.7.0]: https://github.com/diegoglozano/revector/releases/tag/v0.7.0
 [0.6.1]: https://github.com/diegoglozano/revector/releases/tag/v0.6.1
 [0.6.0]: https://github.com/diegoglozano/revector/releases/tag/v0.6.0
 [0.5.0]: https://github.com/diegoglozano/revector/releases/tag/v0.5.0
